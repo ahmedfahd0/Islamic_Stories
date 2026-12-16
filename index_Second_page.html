@@ -1,0 +1,413 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Noor | Islamic Marketplace</title>
+
+    <!-- Existing Global Styles -->
+    <link rel="stylesheet" href="../the first page/Style.css">
+
+    <!-- Marketplace Styles -->
+    <link rel="stylesheet" href="Style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                Noor<span>.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#stories">Stories</a></li>
+                <li><a href="marketplace.html" class="active">Marketplace</a></li>
+                <li><a href="index.html#about">About</a></li>
+            </ul>
+
+            <a href="#products" class="nav-btn">Shop Now</a>
+
+        </nav>
+    </header>
+
+
+    <!-- Section 1: Marketplace Hero -->
+    <section class="market-hero">
+
+        <div class="market-hero-overlay"></div>
+
+        <div class="market-hero-content">
+
+            <span class="market-tag">WELCOME TO NOOR MARKETPLACE</span>
+
+            <h1>Discover Products That <span>Inspire Your Faith</span></h1>
+
+            <p>
+                Explore a collection of Islamic books, prayer essentials,
+                beautiful decorations, and meaningful gifts.
+            </p>
+
+            <a href="#products" class="market-hero-btn">
+                Explore Collection →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Section 2: Categories -->
+    <section class="categories-section">
+
+        <div class="market-container">
+
+            <div class="market-heading">
+                <span class="section-tag">EXPLORE OUR COLLECTION</span>
+                <h2>Shop By Category</h2>
+                <p>Find everything you need in one place.</p>
+            </div>
+
+            <div class="categories-grid">
+
+                <a href="#products" class="category-card">
+                    <div class="category-icon">📖</div>
+                    <h3>Islamic Books</h3>
+                    <p>Knowledge & Wisdom</p>
+                </a>
+
+                <a href="#products" class="category-card">
+                    <div class="category-icon">🕌</div>
+                    <h3>Prayer Essentials</h3>
+                    <p>Tools for Your Worship</p>
+                </a>
+
+                <a href="#products" class="category-card">
+                    <div class="category-icon">📿</div>
+                    <h3>Tasbeeh</h3>
+                    <p>Remember Allah</p>
+                </a>
+
+                <a href="#products" class="category-card">
+                    <div class="category-icon">🎁</div>
+                    <h3>Islamic Gifts</h3>
+                    <p>Meaningful Presents</p>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Section 3: Products -->
+    <section class="products-section" id="products">
+
+        <div class="market-container">
+
+            <div class="products-header">
+
+                <div>
+                    <span class="section-tag">OUR COLLECTION</span>
+                    <h2>Featured Products</h2>
+                    <p>Carefully selected items for your everyday life.</p>
+                </div>
+
+                <select class="sort-select">
+                    <option>Sort By: Featured</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Newest Arrivals</option>
+                </select>
+
+            </div>
+
+
+            <!-- Product Filters -->
+            <div class="product-filters">
+
+                <button class="filter-btn active">All Products</button>
+                <button class="filter-btn">Books</button>
+                <button class="filter-btn">Prayer Essentials</button>
+                <button class="filter-btn">Tasbeeh</button>
+                <button class="filter-btn">Gifts</button>
+
+            </div>
+
+
+            <!-- Products Grid -->
+            <div class="products-grid">
+
+                <!-- Product 1 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <span class="product-badge">BEST SELLER</span>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600"
+                            alt="Islamic book"
+                        >
+
+                        <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">ISLAMIC BOOKS</span>
+
+                        <h3>The Holy Quran</h3>
+
+                        <p class="product-description">
+                            A beautiful edition for daily reading and reflection.
+                        </p>
+
+                        <div class="product-bottom">
+                            <span class="product-price">$25.00</span>
+                            <button class="add-cart-btn">Add to Cart +</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 2 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=600"
+                            alt="Prayer mat"
+                        >
+
+                        <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">PRAYER ESSENTIALS</span>
+
+                        <h3>Premium Prayer Mat</h3>
+
+                        <p class="product-description">
+                            A comfortable and elegant prayer mat.
+                        </p>
+
+                        <div class="product-bottom">
+                            <span class="product-price">$18.00</span>
+                            <button class="add-cart-btn">Add to Cart +</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 3 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?w=600"
+                            alt="Tasbeeh beads"
+                        >
+
+                        <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">TASBEEH</span>
+
+                        <h3>Elegant Tasbeeh</h3>
+
+                        <p class="product-description">
+                            Beautiful prayer beads for daily remembrance.
+                        </p>
+
+                        <div class="product-bottom">
+                            <span class="product-price">$12.00</span>
+                            <button class="add-cart-btn">Add to Cart +</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 4 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+                        <span class="product-badge">NEW</span>
+
+                        <img
+                            src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=600"
+                            alt="Islamic home decoration"
+                        >
+
+                        <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">DECORATION</span>
+
+                        <h3>Islamic Wall Art</h3>
+
+                        <p class="product-description">
+                            Elegant artwork inspired by Islamic design.
+                        </p>
+
+                        <div class="product-bottom">
+                            <span class="product-price">$30.00</span>
+                            <button class="add-cart-btn">Add to Cart +</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 5 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600"
+                            alt="Islamic books collection"
+                        >
+
+                        <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">ISLAMIC BOOKS</span>
+
+                        <h3>Stories of the Prophets</h3>
+
+                        <p class="product-description">
+                            Discover meaningful lessons from prophetic stories.
+                        </p>
+
+                        <div class="product-bottom">
+                            <span class="product-price">$20.00</span>
+                            <button class="add-cart-btn">Add to Cart +</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 6 -->
+                <article class="product-card">
+
+                    <div class="product-image">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1511497584788-876760111969?w=600"
+                            alt="Gift collection"
+                        >
+
+                        <button class="wishlist-btn" aria-label="Add to wishlist">♡</button>
+                    </div>
+
+                    <div class="product-info">
+
+                        <span class="product-category">ISLAMIC GIFTS</span>
+
+                        <h3>Ramadan Gift Box</h3>
+
+                        <p class="product-description">
+                            A thoughtful gift for your loved ones.
+                        </p>
+
+                        <div class="product-bottom">
+                            <span class="product-price">$35.00</span>
+                            <button class="add-cart-btn">Add to Cart +</button>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="view-more">
+                <button class="view-more-btn">View All Products</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Section 4: Special Banner -->
+    <section class="market-banner">
+
+        <div class="market-container banner-content">
+
+            <div>
+                <span class="market-tag">GIVE SOMETHING MEANINGFUL</span>
+
+                <h2>Share the Beauty of Islam</h2>
+
+                <p>
+                    Find meaningful gifts that bring people closer
+                    to faith, knowledge, and kindness.
+                </p>
+            </div>
+
+            <a href="#products" class="banner-btn">
+                Explore Gifts →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Noor<span>.</span></a>
+                <p>Discover stories. Strengthen faith. Inspire hearts.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#stories">Stories</a>
+                <a href="marketplace.html">Marketplace</a>
+                <a href="index.html#about">About</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Noor Islamic Stories. All Rights Reserved.
+        </div>
+
+    </footer>
+
+</body>
+</html>

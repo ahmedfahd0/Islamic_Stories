@@ -1,0 +1,96 @@
+.hero {
+    min-height: 650px;
+    background:
+        url("https://images.unsplash.com/photo-1519817650390-64a93db51149?w=1920")
+        center/cover no-repeat;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(8, 35, 28, 0.82),
+        rgba(8, 35, 28, 0.75)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 800px;
+}
+
+.hero-subtitle {
+    color: #d5ae63;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: 58px;
+    margin: 25px 0 15px;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #d5ae63;
+}
+
+.hero-content > p {
+    color: #e2e5dc;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.search-box {
+    display: flex;
+    background: white;
+    padding: 7px;
+    border-radius: 7px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 15px;
+    font-size: 14px;
+    min-width: 0;
+}
+
+.search-box button {
+    border: none;
+    background: #c69b50;
+    color: #173c32;
+    padding: 0 30px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.hero-verse {
+    margin-top: 35px;
+    font-family: 'Amiri', serif;
+    font-size: 20px;
+    color: #e7d6ae;
+}
+
+.hero-verse span {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    margin-top: 8px;
+    color: #fff;
+}
